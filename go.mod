@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/OpenSlides/openslides-go v0.0.0-20261130120703-ae10bb9c3b78
-	github.com/blevesearch/bleve/v2 v2.6.3
+	github.com/blevesearch/bleve/v2 v2.6.4
 	github.com/goccy/go-yaml v1.19.2
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/sirupsen/logrus v1.10.2
