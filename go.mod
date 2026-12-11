@@ -3,7 +3,7 @@ module github.com/OpenSlides/openslides-search-service
 go 1.27.0
 
 require (
-	github.com/OpenSlides/openslides-go v0.0.0-20261130120703-ae10bb9c3b78
+	github.com/OpenSlides/openslides-go v0.0.0-20261211143702-032bf84abcfb
 	github.com/blevesearch/bleve/v2 v2.6.4
 	github.com/goccy/go-yaml v1.19.2
 	github.com/jackc/pgx/v5 v5.13.0
