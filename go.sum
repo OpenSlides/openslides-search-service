@@ -1,7 +1,9 @@
 github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyUc+g=
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
-github.com/OpenSlides/openslides-go v0.0.0-20261216174243-70a9b73bccd9 h1:gOog9R22GsytRuafVWo2s7Gd80tjWUl0sm3HIjCNoxY=
-github.com/OpenSlides/openslides-go v0.0.0-20261216174243-70a9b73bccd9/go.mod h1:jwFsKuEcSd/I+Hhtt0EZcyvP8B0qtpw8uMwWwjYE1Sg=
+github.com/OpenSlides/openslides-go v0.0.0-20261216193030-b04a4fec590c h1:OW+J4OUuOaHabROdHz1whPxawUMifuNBA6qtow2a97w=
+github.com/OpenSlides/openslides-go v0.0.0-20261216193030-b04a4fec590c/go.mod h1:+4sTC++ckGUvhyeImCHnJHUXADMDm8jRxnOyeNhsMF0=
+github.com/OpenSlides/openslides-go v0.0.0-20261217125245-ac1a058f15bb h1:uWNoszvW+/Bqxn7yi1ImZUV0NyLf0mSRpMiTsl0YKh8=
+github.com/OpenSlides/openslides-go v0.0.0-20261217125245-ac1a058f15bb/go.mod h1:jwFsKuEcSd/I+Hhtt0EZcyvP8B0qtpw8uMwWwjYE1Sg=
 github.com/RoaringBitmap/roaring/v2 v2.14.5 h1:ckd0o545JqDPeVJDgeFoaM21eBixUnlWfYgjE5VnyWw=
 github.com/RoaringBitmap/roaring/v2 v2.14.5/go.mod h1:eq4wdNXxtJIS/oikeCzdX1rBzek7ANzbth041hrU8Q4=
 github.com/bits-and-blooms/bitset v1.24.2 h1:M7/NzVbsytmtfHbumG+K2bremQPMJuqv1JD3vOaFxp0=
@@ -146,7 +148,8 @@ go.opentelemetry.io/otel/trace v1.47.0/go.mod h1:jNaSLa2PZEYFG6fRjJABAu+bw4FS08u
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
-go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
+go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
+go.yaml.in/yaml/v3 v3.0.6/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
 golang.org/x/sync v0.25.0 h1:dJnifr0nMV8/SBnBvdo4eSGGnrc3O4FFx6IqvtLcmRs=
 golang.org/x/sync v0.25.0/go.mod h1:sUUOizhqBxiL6pEWpqNLUiaJn1ShEbZ6BBqskPbjZm0=
 golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
