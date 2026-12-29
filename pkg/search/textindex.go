@@ -126,8 +126,10 @@ func deHTMLAnalyzerConstructor(
 type specialCharFilter struct{}
 
 func (f *specialCharFilter) Filter(input []byte) []byte {
-	input = []byte(html.UnescapeString(string(input)))
-	return input
+	if bytes.IndexByte(input, '&') < 0 {
+		return input
+	}
+	return []byte(html.UnescapeString(string(input)))
 }
 
 func init() {

@@ -12,6 +12,7 @@ import (
 	"reflect"
 	"sort"
 	"strconv"
+	"strings"
 	"testing"
 
 	"github.com/OpenSlides/openslides-go/auth"
@@ -51,6 +52,41 @@ type mockController struct {
 
 func TestMain(m *testing.M) {
 	os.Exit(pgtest.RunTests(m))
+}
+
+func TestSpecialCharFilter(t *testing.T) {
+	filter := &specialCharFilter{}
+	for _, tc := range []struct{ input, want string }{
+		{"", ""},
+		{"Straße 全体", "Straße 全体"},
+		{"M&uuml;ller &amp; Co.", "Müller & Co."},
+		{"&#65; &#x42;", "A B"},
+		{"A & B", "A & B"},
+		{"&unknown;", "&unknown;"},
+		{"&amp;lt;", "&lt;"},
+	} {
+		if got := string(filter.Filter([]byte(tc.input))); got != tc.want {
+			t.Errorf("Filter(%q) = %q, want %q", tc.input, got, tc.want)
+		}
+	}
+}
+
+var filteredText []byte
+
+func BenchmarkSpecialCharFilter(b *testing.B) {
+	filter := &specialCharFilter{}
+	for _, tc := range []struct{ name, text string }{
+		{"plain", "Antrag zur Geschäftsordnung "},
+		{"entities", "M&uuml;ller &amp; Co. "},
+	} {
+		b.Run(tc.name, func(b *testing.B) {
+			input := []byte(strings.Repeat(tc.text, 32))
+			b.ReportAllocs()
+			for b.Loop() {
+				filteredText = filter.Filter(input)
+			}
+		})
+	}
 }
 
 func TestUnrestrictedOutput(t *testing.T) {
